@@ -1,0 +1,15 @@
+{
+  "extraKnownMarketplaces": {
+    "claudekit-skills": {
+      "source": {
+        "source": "github",
+        "repo": "mrgoonie/claudekit-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ai-ml-tools@claudekit-skills": true,
+    "web-dev-tools@claudekit-skills": true,
+    "devops-tools@claudekit-skills": true
+  }
+}
